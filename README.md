@@ -1,3 +1,5 @@
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2Furbanairship%2Fandroid-wallet-native-sample.svg?type=shield)](https://app.fossa.com/projects/git%2Bgithub.com%2Furbanairship%2Fandroid-wallet-native-sample?ref=badge_shield)
+
 Urban Airship Android Native Wallet Sample
 ==========================================
 
@@ -13,3 +15,7 @@ Setup
 
 
 
+
+
+## License
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2Furbanairship%2Fandroid-wallet-native-sample.svg?type=large)](https://app.fossa.com/projects/git%2Bgithub.com%2Furbanairship%2Fandroid-wallet-native-sample?ref=badge_large)
